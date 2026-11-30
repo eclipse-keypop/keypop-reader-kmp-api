@@ -1,0 +1,15 @@
+[versions]
+kotlin = "2.4.21"
+dokka = "2.3.0"
+spotless = "7.0.4"
+# Transcription of the Terminal Reader Definitions API, whose enumerations this API references.
+# Synchronised on MAJOR.MINOR with that specification, like every Keypop API module.
+keypopReaderDefinitions = "1.0.0-SNAPSHOT"
+
+[libraries]
+keypop-reader-definitions = { module = "org.eclipse.keypop:keypop-reader-definitions-kmp-api", version.ref = "keypopReaderDefinitions" }
+
+[plugins]
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
