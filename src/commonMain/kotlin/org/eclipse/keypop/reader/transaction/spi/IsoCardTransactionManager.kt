@@ -18,6 +18,11 @@ package org.eclipse.keypop.reader.transaction.spi
  * @since 3.0.0
  */
 public interface IsoCardTransactionManager : CardTransactionManager {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, As Multichannel Card Transaction
+   * Manager](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_IsoCardTransactionManager_asMultichannelCardTransactionManager)
+   *
+   * @since 3.0.0
+   */
   public fun asMultichannelCardTransactionManager(): MultichannelCardTransactionManager
 }

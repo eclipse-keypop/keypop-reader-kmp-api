@@ -25,6 +25,9 @@ import org.eclipse.keypop.reader.ReaderCommunicationException
 public interface MultichannelCardSelectionManager :
     CardSelectionManager<MultichannelCardSelectionManager> {
   /**
+   * [Normative definition -- Terminal Reader API 3.0, Process Card Selection
+   * Scenario](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_MultichannelCardSelectionManager_processCardSelectionScenario)
+   *
    * @throws CardCommunicationException
    * @throws InvalidCardResponseException
    * @throws ReaderCommunicationException
@@ -40,6 +43,9 @@ public interface MultichannelCardSelectionManager :
   ): MultichannelCardSelectionResult
 
   /**
+   * [Normative definition -- Terminal Reader API 3.0, Import Processed Card Selection
+   * Scenario](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_MultichannelCardSelectionManager_importProcessedCardSelectionScenario)
+   *
    * @throws InvalidCardResponseException
    * @since 3.0.0
    */

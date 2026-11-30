@@ -23,6 +23,9 @@ import org.eclipse.keypop.reader.ReaderCommunicationException
  */
 public interface CardTransactionManager {
   /**
+   * [Normative definition -- Terminal Reader API 3.0, Process
+   * Commands](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardTransactionManager_processCommands)
+   *
    * @throws CardCommunicationException
    * @throws InvalidCardResponseException
    * @throws ReaderCommunicationException

@@ -20,15 +20,30 @@ import org.eclipse.keypop.reader.spi.CardReaderEventHandler
  * @since 3.0.0
  */
 public interface ObservableCardReader : CardReader {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Start Card
+   * Detection](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_ObservableCardReader_startCardDetection)
+   *
+   * @since 3.0.0
+   */
   public fun startCardDetection(
       settings: CardDetectionSettings,
       eventHandler: CardReaderEventHandler
   )
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Stop Card
+   * Detection](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_ObservableCardReader_stopCardDetection)
+   *
+   * @since 3.0.0
+   */
   public fun stopCardDetection()
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Clear Scheduled Card Selection
+   * Scenario](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_ObservableCardReader_clearScheduledCardSelectionScenario)
+   *
+   * @since 3.0.0
+   */
   public fun clearScheduledCardSelectionScenario()
 }

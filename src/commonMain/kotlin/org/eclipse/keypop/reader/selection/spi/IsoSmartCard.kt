@@ -18,9 +18,19 @@ package org.eclipse.keypop.reader.selection.spi
  * @since 3.0.0
  */
 public interface IsoSmartCard : SmartCard {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Get Select Application
+   * Response](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_IsoSmartCard_getSelectApplicationResponse)
+   *
+   * @since 3.0.0
+   */
   public fun getSelectApplicationResponse(): ByteArray?
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Is Basic
+   * Channel](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_IsoSmartCard_isBasicChannel)
+   *
+   * @since 3.0.0
+   */
   public fun isBasicChannel(): Boolean
 }

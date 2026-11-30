@@ -20,19 +20,39 @@ import org.eclipse.keypop.reader.selection.spi.IsoCardSelectionExtension
  * @since 3.0.0
  */
 public interface CardSelectionManager<T : CardSelectionManager<T>> {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Prepare ISO Selection
+   * Case](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardSelectionManager_prepareIsoSelectionCase)
+   *
+   * @since 3.0.0
+   */
   public fun prepareIsoSelectionCase(
       selectionCaseId: Int,
       cardSelector: IsoCardSelector,
       cardSelectionExtension: IsoCardSelectionExtension
   ): T
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Export Card Selection
+   * Scenario](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardSelectionManager_exportCardSelectionScenario)
+   *
+   * @since 3.0.0
+   */
   public fun exportCardSelectionScenario(): String
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Import Card Selection
+   * Scenario](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardSelectionManager_importCardSelectionScenario)
+   *
+   * @since 3.0.0
+   */
   public fun importCardSelectionScenario(cardSelectionScenario: String): T
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Export Processed Card Selection
+   * Scenario](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardSelectionManager_exportProcessedCardSelectionScenario)
+   *
+   * @since 3.0.0
+   */
   public fun exportProcessedCardSelectionScenario(): String
 }

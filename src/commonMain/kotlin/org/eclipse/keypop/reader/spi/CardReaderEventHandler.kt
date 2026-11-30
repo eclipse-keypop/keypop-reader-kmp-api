@@ -20,9 +20,19 @@ import org.eclipse.keypop.reader.CardReaderEvent
  * @since 3.0.0
  */
 public interface CardReaderEventHandler {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, On Reader
+   * Event](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderEventHandler_onReaderEvent)
+   *
+   * @since 3.0.0
+   */
   public fun onReaderEvent(cardReaderEvent: CardReaderEvent)
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, On Reader
+   * Error](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderEventHandler_onReaderError)
+   *
+   * @since 3.0.0
+   */
   public fun onReaderError(context: String, readerName: String, error: Any)
 }

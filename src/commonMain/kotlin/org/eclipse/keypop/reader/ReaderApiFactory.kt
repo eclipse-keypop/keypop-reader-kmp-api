@@ -22,15 +22,35 @@ import org.eclipse.keypop.reader.selection.SingleCardSelectionManager
  * @since 3.0.0
  */
 public interface ReaderApiFactory {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Get Card Reader
+   * Provider](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_ReaderApiFactory_getCardReaderProvider)
+   *
+   * @since 3.0.0
+   */
   public fun getCardReaderProvider(): CardReaderProvider
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Create Single Card Selection
+   * Manager](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_ReaderApiFactory_createSingleCardSelectionManager)
+   *
+   * @since 3.0.0
+   */
   public fun createSingleCardSelectionManager(): SingleCardSelectionManager
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Create Sequential Card Selection
+   * Manager](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_ReaderApiFactory_createSequentialCardSelectionManager)
+   *
+   * @since 3.0.0
+   */
   public fun createSequentialCardSelectionManager(): SequentialCardSelectionManager
 
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Create Multichannel Card Selection
+   * Manager](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_ReaderApiFactory_createMultichannelCardSelectionManager)
+   *
+   * @since 3.0.0
+   */
   public fun createMultichannelCardSelectionManager(): MultichannelCardSelectionManager
 }
