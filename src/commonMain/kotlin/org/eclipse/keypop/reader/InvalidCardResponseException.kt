@@ -17,5 +17,5 @@ package org.eclipse.keypop.reader
  *
  * @since 3.0.0
  */
-public class InvalidCardResponseException(message: String, cause: Throwable? = null) :
+public open class InvalidCardResponseException(message: String, cause: Throwable? = null) :
     RuntimeException(message, cause)
