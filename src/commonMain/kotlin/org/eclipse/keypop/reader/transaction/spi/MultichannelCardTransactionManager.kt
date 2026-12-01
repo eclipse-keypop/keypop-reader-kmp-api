@@ -23,17 +23,6 @@ import org.eclipse.keypop.reader.ReaderCommunicationException
  */
 public interface MultichannelCardTransactionManager : CardTransactionManager {
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Close
-   * Channel](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_MultichannelCardTransactionManager_closeChannel)
-   *
-   * @throws CardCommunicationException
-   * @throws ReaderCommunicationException
-   * @since 3.0.0
-   */
-  @Throws(CardCommunicationException::class, ReaderCommunicationException::class)
-  public fun closeChannel()
-
-  /**
    * [Normative definition -- Terminal Reader API 3.0, Process Commands And Close
    * Channel](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_MultichannelCardTransactionManager_processCommandsAndCloseChannel)
    *
@@ -47,4 +36,15 @@ public interface MultichannelCardTransactionManager : CardTransactionManager {
       InvalidCardResponseException::class,
       ReaderCommunicationException::class)
   public fun processCommandsAndCloseChannel()
+
+  /**
+   * [Normative definition -- Terminal Reader API 3.0, Close
+   * Channel](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_MultichannelCardTransactionManager_closeChannel)
+   *
+   * @throws CardCommunicationException
+   * @throws ReaderCommunicationException
+   * @since 3.0.0
+   */
+  @Throws(CardCommunicationException::class, ReaderCommunicationException::class)
+  public fun closeChannel()
 }
