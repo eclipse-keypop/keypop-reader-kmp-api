@@ -52,4 +52,5 @@ Keypop Reader Definitions KMP API (1.0.0)
 Both are carried to the consumers of this API: the Kotlin standard library as a `compile`
 dependency of the JVM module and a `runtime` dependency of the root module, and the Reader
 Definitions API as an `api` dependency, its `CardType` and `RfTechnology` enumerations appearing in
-the public signatures of this module. The build also uses Dokka to generate the documentation, but neither is published nor redistributed.
+the public signatures of this module. The build also uses Dokka to generate the documentation, but it is
+neither published nor redistributed.
