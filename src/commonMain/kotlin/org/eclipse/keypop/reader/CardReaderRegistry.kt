@@ -13,14 +13,14 @@ package org.eclipse.keypop.reader
 
 /**
  * [Normative definition -- Terminal Reader API 3.0, Card Reader
- * Provider](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderProvider)
+ * Registry](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderRegistry)
  *
  * @since 3.0.0
  */
-public interface CardReaderProvider {
+public interface CardReaderRegistry {
   /**
    * [Normative definition -- Terminal Reader API 3.0, Get Reader
-   * Names](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderProvider_getReaderNames)
+   * Names](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderRegistry_getReaderNames)
    *
    * @since 3.0.0
    */
@@ -28,23 +28,23 @@ public interface CardReaderProvider {
 
   /**
    * [Normative definition -- Terminal Reader API 3.0, Get
-   * Readers](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderProvider_getReaders)
+   * Readers](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderRegistry_getReaders)
    *
    * @since 3.0.0
    */
   public fun getReaders(): Set<CardReader>
 
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Get
-   * Reader](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderProvider_getReader)
+   * [Normative definition -- Terminal Reader API 3.0,
+   * Reader](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderRegistry_reader)
    *
    * @since 3.0.0
    */
-  public fun getReader(readerName: String): CardReader?
+  public fun reader(readerName: String): CardReader?
 
   /**
    * [Normative definition -- Terminal Reader API 3.0, Find
-   * Reader](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderProvider_findReader)
+   * Reader](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderRegistry_findReader)
    *
    * @since 3.0.0
    */
