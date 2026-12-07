@@ -19,18 +19,18 @@ package org.eclipse.keypop.reader.selection.spi
  */
 public interface SmartCard {
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Get Power On
-   * Data](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_SmartCard_getPowerOnData)
+   * [Normative definition -- Terminal Reader API 3.0,
+   * `powerOnData`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#prop_SmartCard_powerOnData)
    *
    * @since 3.0.0
    */
-  public fun getPowerOnData(): String?
+  public val powerOnData: String?
 
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Is
-   * Active](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_SmartCard_isActive)
+   * [Normative definition -- Terminal Reader API 3.0,
+   * `isActive`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#prop_SmartCard_isActive)
    *
    * @since 3.0.0
    */
-  public fun isActive(): Boolean
+  public val isActive: Boolean
 }

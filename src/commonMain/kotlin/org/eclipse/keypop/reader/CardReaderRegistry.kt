@@ -19,20 +19,20 @@ package org.eclipse.keypop.reader
  */
 public interface CardReaderRegistry {
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Get Reader
-   * Names](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderRegistry_getReaderNames)
+   * [Normative definition -- Terminal Reader API 3.0,
+   * `readerNames`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#prop_CardReaderRegistry_readerNames)
    *
    * @since 3.0.0
    */
-  public fun getReaderNames(): Set<String>
+  public val readerNames: Set<String>
 
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Get
-   * Readers](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReaderRegistry_getReaders)
+   * [Normative definition -- Terminal Reader API 3.0,
+   * `readers`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#prop_CardReaderRegistry_readers)
    *
    * @since 3.0.0
    */
-  public fun getReaders(): Set<CardReader>
+  public val readers: Set<CardReader>
 
   /**
    * [Normative definition -- Terminal Reader API 3.0,

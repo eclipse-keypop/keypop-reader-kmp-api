@@ -23,12 +23,12 @@ import org.eclipse.keypop.reader.selection.SingleCardSelectionManager
  */
 public interface ReaderApiFactory {
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Get Card Reader
-   * Registry](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_ReaderApiFactory_getCardReaderRegistry)
+   * [Normative definition -- Terminal Reader API 3.0,
+   * `cardReaderRegistry`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#prop_ReaderApiFactory_cardReaderRegistry)
    *
    * @since 3.0.0
    */
-  public fun getCardReaderRegistry(): CardReaderRegistry
+  public val cardReaderRegistry: CardReaderRegistry
 
   /**
    * [Normative definition -- Terminal Reader API 3.0, Create Single Card Selection

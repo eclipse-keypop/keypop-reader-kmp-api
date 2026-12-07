@@ -19,20 +19,20 @@ package org.eclipse.keypop.reader
  */
 public interface CardReader {
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Get
-   * Name](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReader_getName)
+   * [Normative definition -- Terminal Reader API 3.0,
+   * `name`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#prop_CardReader_name)
    *
    * @since 3.0.0
    */
-  public fun getName(): String
+  public val name: String
 
   /**
-   * [Normative definition -- Terminal Reader API 3.0, Is
-   * Contactless](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#op_CardReader_isContactless)
+   * [Normative definition -- Terminal Reader API 3.0,
+   * `isContactless`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#prop_CardReader_isContactless)
    *
    * @since 3.0.0
    */
-  public fun isContactless(): Boolean
+  public val isContactless: Boolean
 
   /**
    * [Normative definition -- Terminal Reader API 3.0, Is Card
