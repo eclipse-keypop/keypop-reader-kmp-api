@@ -24,35 +24,35 @@ public data class IsoCardSelector
 @JvmOverloads
 constructor(
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, ISO Card Selector, row
      * `dfName`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
      *
      * @since 3.0.0
      */
     val dfName: ByteArray? = null,
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, ISO Card Selector, row
      * `cardType`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
      *
      * @since 3.0.0
      */
     val cardType: CardType? = null,
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, ISO Card Selector, row
      * `powerOnDataRegex`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
      *
      * @since 3.0.0
      */
     val powerOnDataRegex: String? = null,
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, ISO Card Selector, row
      * `fileOccurrence`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
      *
      * @since 3.0.0
      */
     val fileOccurrence: FileOccurrence = FileOccurrence.FIRST,
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, ISO Card Selector, row
      * `fileControlInformation`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
      *
      * @since 3.0.0

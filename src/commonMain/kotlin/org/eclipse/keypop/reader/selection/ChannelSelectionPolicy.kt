@@ -19,14 +19,14 @@ package org.eclipse.keypop.reader.selection
  */
 public enum class ChannelSelectionPolicy {
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Channel Selection Policy, row
    * `ALLOW_BASIC_CHANNEL`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_ChannelSelectionPolicy)
    *
    * @since 3.0.0
    */
   ALLOW_BASIC_CHANNEL,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Channel Selection Policy, row
    * `LOGICAL_CHANNEL_ONLY`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_ChannelSelectionPolicy)
    *
    * @since 3.0.0

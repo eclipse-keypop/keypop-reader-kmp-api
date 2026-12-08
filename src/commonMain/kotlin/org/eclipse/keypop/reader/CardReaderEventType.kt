@@ -19,28 +19,28 @@ package org.eclipse.keypop.reader
  */
 public enum class CardReaderEventType {
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Card Reader Event Type, row
    * `CARD_INSERTED`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEventType)
    *
    * @since 3.0.0
    */
   CARD_INSERTED,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Card Reader Event Type, row
    * `CARD_MATCHED`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEventType)
    *
    * @since 3.0.0
    */
   CARD_MATCHED,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Card Reader Event Type, row
    * `CARD_REMOVED`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEventType)
    *
    * @since 3.0.0
    */
   CARD_REMOVED,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Card Reader Event Type, row
    * `READER_UNREGISTERED`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEventType)
    *
    * @since 3.0.0

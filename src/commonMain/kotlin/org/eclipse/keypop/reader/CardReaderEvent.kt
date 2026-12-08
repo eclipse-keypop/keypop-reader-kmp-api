@@ -21,21 +21,21 @@ import org.eclipse.keypop.reader.selection.ScheduledCardSelectionsResponse
  */
 public data class CardReaderEvent(
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, Card Reader Event, row
      * `readerName`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEvent)
      *
      * @since 3.0.0
      */
     val readerName: String,
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, Card Reader Event, row
      * `type`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEvent)
      *
      * @since 3.0.0
      */
     val type: CardReaderEventType,
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, Card Reader Event, row
      * `scheduledCardSelectionsResponse`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEvent)
      *
      * @since 3.0.0

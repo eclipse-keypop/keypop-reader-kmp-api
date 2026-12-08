@@ -19,28 +19,28 @@ package org.eclipse.keypop.reader.selection
  */
 public enum class FileControlInformation {
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, File Control Information, row
    * `FCI`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_FileControlInformation)
    *
    * @since 3.0.0
    */
   FCI,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, File Control Information, row
    * `FCP`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_FileControlInformation)
    *
    * @since 3.0.0
    */
   FCP,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, File Control Information, row
    * `FMD`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_FileControlInformation)
    *
    * @since 3.0.0
    */
   FMD,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, File Control Information, row
    * `NO_RESPONSE`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_FileControlInformation)
    *
    * @since 3.0.0

@@ -19,7 +19,7 @@ package org.eclipse.keypop.reader
  */
 public object ReaderApiProperties {
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Reader API Properties, row
    * `VERSION`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_ReaderApiProperties)
    *
    * @since 3.0.0

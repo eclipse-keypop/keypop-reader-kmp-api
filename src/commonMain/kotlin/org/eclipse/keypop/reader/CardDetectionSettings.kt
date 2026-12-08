@@ -24,21 +24,21 @@ public data class CardDetectionSettings
 @JvmOverloads
 constructor(
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, Card Detection Settings, row
      * `detectionMode`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardDetectionSettings)
      *
      * @since 3.0.0
      */
     val detectionMode: DetectionMode = DetectionMode.REPEATING,
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, Card Detection Settings, row
      * `rfTechnologies`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardDetectionSettings)
      *
      * @since 3.0.0
      */
     val rfTechnologies: Set<RfTechnology> = setOf(RfTechnology.ISO_14443_AB),
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, Card Detection Settings, row
      * `ecpFrame`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardDetectionSettings)
      *
      * @since 3.0.0

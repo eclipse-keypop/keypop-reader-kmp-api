@@ -24,14 +24,14 @@ public data class BasicCardSelector
 @JvmOverloads
 constructor(
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, Basic Card Selector, row
      * `cardType`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_BasicCardSelector)
      *
      * @since 3.0.0
      */
     val cardType: CardType? = null,
     /**
-     * [Normative definition -- Terminal Reader API 3.0,
+     * [Normative definition -- Terminal Reader API 3.0, Basic Card Selector, row
      * `powerOnDataRegex`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_BasicCardSelector)
      *
      * @since 3.0.0

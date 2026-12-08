@@ -19,14 +19,14 @@ package org.eclipse.keypop.reader
  */
 public enum class DetectionMode {
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Detection Mode, row
    * `REPEATING`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_DetectionMode)
    *
    * @since 3.0.0
    */
   REPEATING,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Detection Mode, row
    * `SINGLE_SHOT`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_DetectionMode)
    *
    * @since 3.0.0

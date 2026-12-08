@@ -19,14 +19,14 @@ package org.eclipse.keypop.reader.selection
  */
 public enum class CardPresenceNotificationPolicy {
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Card Presence Notification Policy, row
    * `ALWAYS`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardPresenceNotificationPolicy)
    *
    * @since 3.0.0
    */
   ALWAYS,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, Card Presence Notification Policy, row
    * `MATCHED_ONLY`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardPresenceNotificationPolicy)
    *
    * @since 3.0.0

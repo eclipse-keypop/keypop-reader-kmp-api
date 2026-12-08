@@ -19,28 +19,28 @@ package org.eclipse.keypop.reader.selection
  */
 public enum class FileOccurrence {
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, File Occurrence, row
    * `FIRST`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_FileOccurrence)
    *
    * @since 3.0.0
    */
   FIRST,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, File Occurrence, row
    * `LAST`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_FileOccurrence)
    *
    * @since 3.0.0
    */
   LAST,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, File Occurrence, row
    * `NEXT`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_FileOccurrence)
    *
    * @since 3.0.0
    */
   NEXT,
   /**
-   * [Normative definition -- Terminal Reader API 3.0,
+   * [Normative definition -- Terminal Reader API 3.0, File Occurrence, row
    * `PREVIOUS`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_FileOccurrence)
    *
    * @since 3.0.0
