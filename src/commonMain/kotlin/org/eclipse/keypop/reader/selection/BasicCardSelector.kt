@@ -23,8 +23,18 @@ import org.eclipse.keypop.reader.definitions.CardType
 public data class BasicCardSelector
 @JvmOverloads
 constructor(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `cardType`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_BasicCardSelector)
+     *
+     * @since 3.0.0
+     */
     val cardType: CardType? = null,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `powerOnDataRegex`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_BasicCardSelector)
+     *
+     * @since 3.0.0
+     */
     val powerOnDataRegex: String? = null
 ) : CardSelector

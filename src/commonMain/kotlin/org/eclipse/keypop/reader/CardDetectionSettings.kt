@@ -23,11 +23,26 @@ import org.eclipse.keypop.reader.definitions.RfTechnology
 public data class CardDetectionSettings
 @JvmOverloads
 constructor(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `detectionMode`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardDetectionSettings)
+     *
+     * @since 3.0.0
+     */
     val detectionMode: DetectionMode = DetectionMode.REPEATING,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `rfTechnologies`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardDetectionSettings)
+     *
+     * @since 3.0.0
+     */
     val rfTechnologies: Set<RfTechnology> = setOf(RfTechnology.ISO_14443_AB),
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `ecpFrame`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardDetectionSettings)
+     *
+     * @since 3.0.0
+     */
     val ecpFrame: ByteArray? = null
 ) {
 

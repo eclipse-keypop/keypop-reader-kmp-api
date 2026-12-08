@@ -18,6 +18,11 @@ package org.eclipse.keypop.reader
  * @since 3.0.0
  */
 public object ReaderApiProperties {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Reader API 3.0,
+   * `VERSION`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_ReaderApiProperties)
+   *
+   * @since 3.0.0
+   */
   public const val VERSION: String = "3.0"
 }

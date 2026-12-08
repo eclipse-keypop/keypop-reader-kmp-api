@@ -20,10 +20,25 @@ import org.eclipse.keypop.reader.selection.ScheduledCardSelectionsResponse
  * @since 3.0.0
  */
 public data class CardReaderEvent(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `readerName`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEvent)
+     *
+     * @since 3.0.0
+     */
     val readerName: String,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `type`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEvent)
+     *
+     * @since 3.0.0
+     */
     val type: CardReaderEventType,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `scheduledCardSelectionsResponse`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardReaderEvent)
+     *
+     * @since 3.0.0
+     */
     val scheduledCardSelectionsResponse: ScheduledCardSelectionsResponse?
 )

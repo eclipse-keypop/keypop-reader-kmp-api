@@ -21,10 +21,25 @@ import org.eclipse.keypop.reader.selection.spi.SmartCard
  * @since 3.0.0
  */
 public data class SingleCardSelectionResult(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `cardType`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_SingleCardSelectionResult)
+     *
+     * @since 3.0.0
+     */
     val cardType: CardType,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `selectionCaseId`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_SingleCardSelectionResult)
+     *
+     * @since 3.0.0
+     */
     val selectionCaseId: Int?,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `smartCard`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_SingleCardSelectionResult)
+     *
+     * @since 3.0.0
+     */
     val smartCard: SmartCard?
 )

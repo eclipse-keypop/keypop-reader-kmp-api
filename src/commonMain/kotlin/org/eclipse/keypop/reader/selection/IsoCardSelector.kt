@@ -23,15 +23,40 @@ import org.eclipse.keypop.reader.definitions.CardType
 public data class IsoCardSelector
 @JvmOverloads
 constructor(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `dfName`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
+     *
+     * @since 3.0.0
+     */
     val dfName: ByteArray? = null,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `cardType`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
+     *
+     * @since 3.0.0
+     */
     val cardType: CardType? = null,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `powerOnDataRegex`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
+     *
+     * @since 3.0.0
+     */
     val powerOnDataRegex: String? = null,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `fileOccurrence`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
+     *
+     * @since 3.0.0
+     */
     val fileOccurrence: FileOccurrence = FileOccurrence.FIRST,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Reader API 3.0,
+     * `fileControlInformation`](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_IsoCardSelector)
+     *
+     * @since 3.0.0
+     */
     val fileControlInformation: FileControlInformation = FileControlInformation.FCI
 ) : CardSelector {
 
