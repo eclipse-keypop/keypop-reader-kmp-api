@@ -11,6 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.reader.selection
 
+import kotlin.jvm.JvmOverloads
 import org.eclipse.keypop.reader.definitions.CardType
 
 /**
@@ -19,7 +20,9 @@ import org.eclipse.keypop.reader.definitions.CardType
  *
  * @since 3.0.0
  */
-public data class BasicCardSelector(
+public data class BasicCardSelector
+@JvmOverloads
+constructor(
     /** @since 3.0.0 */
     val cardType: CardType? = null,
     /** @since 3.0.0 */

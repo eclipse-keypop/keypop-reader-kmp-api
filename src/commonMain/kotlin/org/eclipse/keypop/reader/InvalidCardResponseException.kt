@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.reader
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Reader API 3.0, Invalid Card
  * Response](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_InvalidCardResponse)
  *
  * @since 3.0.0
  */
-public open class InvalidCardResponseException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class InvalidCardResponseException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

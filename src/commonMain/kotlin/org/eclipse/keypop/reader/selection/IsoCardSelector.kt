@@ -11,6 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.reader.selection
 
+import kotlin.jvm.JvmOverloads
 import org.eclipse.keypop.reader.definitions.CardType
 
 /**
@@ -19,13 +20,15 @@ import org.eclipse.keypop.reader.definitions.CardType
  *
  * @since 3.0.0
  */
-public data class IsoCardSelector(
+public data class IsoCardSelector
+@JvmOverloads
+constructor(
+    /** @since 3.0.0 */
+    val dfName: ByteArray? = null,
     /** @since 3.0.0 */
     val cardType: CardType? = null,
     /** @since 3.0.0 */
     val powerOnDataRegex: String? = null,
-    /** @since 3.0.0 */
-    val dfName: ByteArray? = null,
     /** @since 3.0.0 */
     val fileOccurrence: FileOccurrence = FileOccurrence.FIRST,
     /** @since 3.0.0 */
@@ -42,18 +45,18 @@ public data class IsoCardSelector(
   override fun equals(other: Any?): Boolean {
     if (this === other) return true
     if (other !is IsoCardSelector) return false
-    return cardType == other.cardType &&
+    return (dfName?.contentEquals(other.dfName) ?: (other.dfName == null)) &&
+        cardType == other.cardType &&
         powerOnDataRegex == other.powerOnDataRegex &&
-        (dfName?.contentEquals(other.dfName) ?: (other.dfName == null)) &&
         fileOccurrence == other.fileOccurrence &&
         fileControlInformation == other.fileControlInformation
   }
 
   /** @since 3.0.0 */
   override fun hashCode(): Int {
-    var result = cardType?.hashCode() ?: 0
+    var result = dfName?.contentHashCode() ?: 0
+    result = 31 * result + (cardType?.hashCode() ?: 0)
     result = 31 * result + (powerOnDataRegex?.hashCode() ?: 0)
-    result = 31 * result + (dfName?.contentHashCode() ?: 0)
     result = 31 * result + fileOccurrence.hashCode()
     result = 31 * result + fileControlInformation.hashCode()
     return result
@@ -67,7 +70,7 @@ public data class IsoCardSelector(
    * @since 3.0.0
    */
   override fun toString(): String =
-      "IsoCardSelector(cardType=$cardType, powerOnDataRegex=$powerOnDataRegex, " +
-          "dfName=${dfName?.toHexString(HexFormat.UpperCase)}, fileOccurrence=$fileOccurrence, " +
-          "fileControlInformation=$fileControlInformation)"
+      "IsoCardSelector(dfName=${dfName?.toHexString(HexFormat.UpperCase)}, " +
+          "cardType=$cardType, powerOnDataRegex=$powerOnDataRegex, " +
+          "fileOccurrence=$fileOccurrence, fileControlInformation=$fileControlInformation)"
 }

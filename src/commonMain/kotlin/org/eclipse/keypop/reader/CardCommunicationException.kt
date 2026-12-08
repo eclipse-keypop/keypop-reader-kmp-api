@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.reader
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Reader API 3.0, Card
  * Communication](https://docs.terminal-api.calypsonet.org/reader/latest-3.0/#type_CardCommunication)
  *
  * @since 3.0.0
  */
-public open class CardCommunicationException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class CardCommunicationException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

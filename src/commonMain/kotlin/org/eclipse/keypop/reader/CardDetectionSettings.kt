@@ -11,6 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.reader
 
+import kotlin.jvm.JvmOverloads
 import org.eclipse.keypop.reader.definitions.RfTechnology
 
 /**
@@ -19,7 +20,9 @@ import org.eclipse.keypop.reader.definitions.RfTechnology
  *
  * @since 3.0.0
  */
-public data class CardDetectionSettings(
+public data class CardDetectionSettings
+@JvmOverloads
+constructor(
     /** @since 3.0.0 */
     val detectionMode: DetectionMode = DetectionMode.REPEATING,
     /** @since 3.0.0 */
