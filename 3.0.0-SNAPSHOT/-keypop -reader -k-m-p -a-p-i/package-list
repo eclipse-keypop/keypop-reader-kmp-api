@@ -155,6 +155,7 @@ $dokka.location:org.eclipse.keypop.reader/ReaderApiProperties///PointingToDeclar
 $dokka.location:org.eclipse.keypop.reader/ReaderApiProperties/VERSION/#/PointingToDeclaration/-keypop -reader -k-m-p -a-p-i/org.eclipse.keypop.reader/-reader-api-properties/-v-e-r-s-i-o-n.html
 $dokka.location:org.eclipse.keypop.reader/ReaderCommunicationException///PointingToDeclaration/-keypop -reader -k-m-p -a-p-i/org.eclipse.keypop.reader/-reader-communication-exception/index.html
 $dokka.location:org.eclipse.keypop.reader/ReaderCommunicationException/ReaderCommunicationException/#kotlin.String#kotlin.Throwable?/PointingToDeclaration/-keypop -reader -k-m-p -a-p-i/org.eclipse.keypop.reader/-reader-communication-exception/-reader-communication-exception.html
+$dokka.location:org.eclipse.keypop.reader/TerminalApiException///PointingToDeclaration/-keypop -reader -k-m-p -a-p-i/org.eclipse.keypop.reader/-terminal-api-exception/index.html
 org.eclipse.keypop.reader
 org.eclipse.keypop.reader.selection
 org.eclipse.keypop.reader.selection.spi
