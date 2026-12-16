@@ -21,4 +21,4 @@ import kotlin.jvm.JvmOverloads
  */
 public open class ReaderCommunicationException
 @JvmOverloads
-constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)
+constructor(message: String, cause: Throwable? = null) : TerminalApiException(message, cause)

@@ -41,7 +41,7 @@ public interface CardReader {
    * @throws ReaderCommunicationException
    * @since 3.0.0
    */
-  @Throws(ReaderCommunicationException::class) public fun isCardPresent(): Boolean
+  @Throws(TerminalApiException::class) public fun isCardPresent(): Boolean
 
   /**
    * [Normative definition -- Terminal Reader API 3.0, End Card

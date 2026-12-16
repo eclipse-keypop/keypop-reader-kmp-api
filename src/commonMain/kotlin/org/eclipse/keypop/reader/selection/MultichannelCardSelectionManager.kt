@@ -15,6 +15,7 @@ import org.eclipse.keypop.reader.CardCommunicationException
 import org.eclipse.keypop.reader.CardReader
 import org.eclipse.keypop.reader.InvalidCardResponseException
 import org.eclipse.keypop.reader.ReaderCommunicationException
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Reader API 3.0, Multichannel Card Selection
@@ -33,10 +34,7 @@ public interface MultichannelCardSelectionManager :
    * @throws ReaderCommunicationException
    * @since 3.0.0
    */
-  @Throws(
-      CardCommunicationException::class,
-      InvalidCardResponseException::class,
-      ReaderCommunicationException::class)
+  @Throws(TerminalApiException::class)
   public fun processCardSelectionScenario(
       reader: CardReader,
       channelSelectionPolicy: ChannelSelectionPolicy
@@ -49,7 +47,7 @@ public interface MultichannelCardSelectionManager :
    * @throws InvalidCardResponseException
    * @since 3.0.0
    */
-  @Throws(InvalidCardResponseException::class)
+  @Throws(TerminalApiException::class)
   public fun importProcessedCardSelectionScenario(
       processedCardSelectionScenario: String
   ): MultichannelCardSelectionResult

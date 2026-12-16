@@ -14,6 +14,7 @@ package org.eclipse.keypop.reader.transaction.spi
 import org.eclipse.keypop.reader.CardCommunicationException
 import org.eclipse.keypop.reader.InvalidCardResponseException
 import org.eclipse.keypop.reader.ReaderCommunicationException
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Reader API 3.0, Card Transaction
@@ -31,9 +32,5 @@ public interface CardTransactionManager {
    * @throws ReaderCommunicationException
    * @since 3.0.0
    */
-  @Throws(
-      CardCommunicationException::class,
-      InvalidCardResponseException::class,
-      ReaderCommunicationException::class)
-  public fun processCommands()
+  @Throws(TerminalApiException::class) public fun processCommands()
 }
